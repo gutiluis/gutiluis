@@ -44,9 +44,9 @@ React, Bootstrap, Tailwind CSS, LynxJS, WASM
 Vitest, Pytest, Unittest, Logging, PDB, Bats
 
 **🗄 Databases:**  
-RDBMS: MySQL, PostgreSQL, SQLite
-NoSQL: MongoDB
-BaaS: Supabase
+RDBMS: MySQL, PostgreSQL, SQLite  
+NoSQL: MongoDB  
+BaaS: Supabase  
 
 **🔄 CI/CD:**  
 GitHub Actions
