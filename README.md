@@ -53,7 +53,7 @@ Docker, Colima
 **🛡 Security:**  
 Safety
 
-**☁️ Cloud & Infrastructure:**
+**☁️ Cloud & Infrastructure:** 
 Oracle Cloud Infrastructure (OCI), Linux, Nginx, Gunicorn
 
 ---
