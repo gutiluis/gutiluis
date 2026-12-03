@@ -26,7 +26,7 @@ I love specializing in designing scalable distributed systems, high-performance 
 ### ⚡ Tech Stack
 
 **💻 Languages & Markup:**  
-Python, JavaScript, HTML/CSS, TypeScript, SQL, Rust, YAML, JSON
+Python, JavaScript, HTML5/CSS, TypeScript, SQL, Rust, YAML, JSON
 
 **🛠 Tools:**  
 Git, GitHub, CLI, Bash
@@ -41,13 +41,14 @@ Stripe
 React, Bootstrap, Tailwind CSS, LynxJS, WASM
 
 **🧪 Testing & Debugging:**  
-Vitest, Pytest, Unittest, Logging, Pdb, Bats
+Vitest, Pytest, Unittest, Logging, PDB, Bats
 
 **🗄 Databases:**  
-RDBMS: MySQL, PostgreSQL, SQLite, Supabase  
+RDBMS: MySQL, PostgreSQL, SQLite
 NoSQL: MongoDB
+BaaS: Supabase
 
-🔄 CI/CD:
+**🔄 CI/CD:**  
 GitHub Actions
 
 **🐳 Containers & Deployment:**  
