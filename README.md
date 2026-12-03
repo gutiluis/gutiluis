@@ -29,7 +29,7 @@ I love specializing in designing scalable distributed systems, high-performance 
 Python, JavaScript, HTML5/CSS, TypeScript, SQL, Rust, YAML, JSON
 
 **🛠 Tools:**  
-Git, GitHub, CLI, Bash
+Git, GitHub, CLI, Bash, GitLab
 
 **🌐 Web Frameworks:**  
 Flask, Django, Axum
