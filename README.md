@@ -53,6 +53,9 @@ Docker, Colima
 **🛡 Security:**  
 Safety
 
+**☁️ Cloud & Infrastructure:**
+Oracle Cloud Infrastructure (OCI), Linux, Nginx, Gunicorn
+
 ---
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
